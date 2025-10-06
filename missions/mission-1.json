@@ -1,0 +1,12 @@
+{
+  "name": "L-formationen",
+  "description": "Rita bokstaven L på rutnätet",
+  "difficulty": "Lätt",
+  "commands": [
+    "FORWARD", "FORWARD", "FORWARD", "FORWARD",
+    "RIGHT", "RIGHT",
+    "FORWARD", "FORWARD", "FORWARD",
+    "LEFT",
+    "FORWARD", "FORWARD", "FORWARD"
+  ]
+}

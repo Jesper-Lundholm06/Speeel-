@@ -1,0 +1,11 @@
+{
+  "name": "Zig-Zag",
+  "description": "Korsa hela rutnätet i sicksack.",
+  "difficulty": "svår",
+  "commands": [
+    "FORWARD", "RIGHT", "FORWARD", "LEFT",
+    "FORWARD", "RIGHT", "FORWARD", "LEFT",
+    "FORWARD", "RIGHT", "FORWARD", "LEFT",
+    "FORWARD", "RIGHT", "FORWARD", "LEFT"
+  ]
+}

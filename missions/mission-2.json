@@ -1,0 +1,16 @@
+
+{
+"name": "Spiral",
+  "description": "Skapa en spiral genom att göra kortare och kortare rörelser",
+  "difficulty": "Medel",
+  "commands": [
+    "FORWARD", "FORWARD", "FORWARD", "FORWARD",
+    "RIGHT",
+    "FORWARD", "FORWARD", "FORWARD",
+    "RIGHT",
+    "FORWARD", "FORWARD",
+    "RIGHT",
+    "FORWARD",
+    "RIGHT"
+  ]
+}

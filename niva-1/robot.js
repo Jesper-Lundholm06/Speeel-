@@ -4,7 +4,7 @@ const robot = {
   // STATE - Vad roboten kommer ihåg
   x: 0,
   y: 0,
-  direction: 'NORTH',
+  direction: "NORTH",
 
   // ACTIONS - Vad roboten kan göra
 
@@ -12,7 +12,7 @@ const robot = {
    * Flyttar roboten ett steg framåt i den riktning den tittar
    */
   moveForward() {
-    // TODO: Implementera logik för att flytta roboten
+     // TODO: Implementera logik för att flytta roboten
     // Tips: Använd if/else eller switch för att kolla this.direction
     // och uppdatera antingen this.x eller this.y
     
@@ -20,24 +20,57 @@ const robot = {
     // if (this.direction === 'NORTH') {
     //   this.y++;
     // } else if ...
+    if (this.direction === "NORTH") {
+      this.y++;
+    } else if (this.direction === "EAST") {
+      this.x++;
+    } else if (this.direction === "SOUTH") {
+      this.y--;
+    } else if (this.direction === "WEST") {
+      this.x--;
+    }
   },
 
   /**
    * Svänger roboten 90 grader åt höger (medurs)
    */
   turnRight() {
-    // TODO: Implementera logik för att rotera medurs
+     // TODO: Implementera logik för att rotera medurs
     // NORTH -> EAST -> SOUTH -> WEST -> NORTH
     
     // Tips: if/else eller switch fungerar bra här också
+    if (this.direction === "NORTH") {
+      this.direction = "EAST";
+    } else if (this.direction === "EAST") {
+      this.direction = "SOUTH";
+    } else if (this.direction === "SOUTH") {
+      this.direction = "WEST";
+    } else if (this.direction === "WEST") {
+      this.direction = "NORTH";
+    }
   },
 
   /**
    * Svänger roboten 90 grader åt vänster (moturs)
    */
+      // NORTH -> WEST -> SOUTH -> EAST -> NORTH
+
   turnLeft() {
-    // TODO: Implementera logik för att rotera moturs
-    // NORTH -> WEST -> SOUTH -> EAST -> NORTH
+    if (this.direction === "NORTH") {
+      this.direction = "WEST";
+    } else if (this.direction === "WEST") {
+      this.direction = "SOUTH";
+    } else if (this.direction === "SOUTH") {
+      this.direction = "EAST";
+    } else if (this.direction === "EAST") {
+      this.direction = "NORTH";
+    }
+  },
+
+  reset() {
+    this.x = 0;
+    this.y = 0;
+    this.direction = "NORTH";
   },
 
   /**
@@ -46,7 +79,7 @@ const robot = {
    */
   getPosition() {
     return `Jag är på x:${this.x}, y:${this.y} och tittar åt ${this.direction}`;
-  }
+  },
 };
 
 // Gör roboten tillgänglig globalt för testning
